@@ -1,0 +1,1392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>ATTEMPT MEDIA — BUILD. PROMOTE. GROW. | Creative Digital Agency</title>
+  <meta name="description" content="ATTEMPT MEDIA is a creative digital media and marketing agency helping businesses grow online with websites, social media marketing, reels editing, and brand identity. Your Business Deserves To Be Seen." />
+  <meta name="keywords" content="ATTEMPT MEDIA, digital marketing agency, website development, social media marketing, reel editing, branding, Google Business Profile, monthly digital growth plans" />
+  <meta name="author" content="ATTEMPT MEDIA" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="color-scheme" content="dark" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ATTEMPT MEDIA — BUILD. PROMOTE. GROW." />
+  <meta property="og:description" content="Your Business Deserves To Be Seen. Websites | Social Media Marketing | Branding | Digital Growth — Everything your business needs to grow online, under one roof." />
+  <meta property="og:image" content="assets/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:site_name" content="ATTEMPT MEDIA" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ATTEMPT MEDIA — BUILD. PROMOTE. GROW." />
+  <meta name="twitter:description" content="Your Business Deserves To Be Seen. Everything your business needs to grow online, under one roof." />
+  <meta name="twitter:image" content="assets/images/og-image.png" />
+
+  <!-- Favicons generated from official A symbol -->
+  <link rel="icon" href="assets/images/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/favicon-16x16.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png" />
+
+  <!-- Preload self-hosted Switzer fonts (Regular, Bold, Black) -->
+  <link rel="preload" href="assets/fonts/Switzer-Regular.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/Switzer-Bold.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/Switzer-Black.woff2" as="font" type="font/woff2" crossorigin />
+
+  <!-- Preload official logo -->
+  <link rel="preload" href="assets/images/logo.webp" as="image" type="image/webp" />
+
+  <!-- Structured Data (LocalBusiness / ProfessionalService) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "ATTEMPT MEDIA",
+    "slogan": "BUILD. PROMOTE. GROW.",
+    "description": "Creative digital media and marketing agency offering website development, social media marketing, video and reel editing, branding and identity, Google Business Profile setup, and digital growth strategies.",
+    "telephone": "+91-63727-06976",
+    "image": "assets/images/og-image.png",
+    "logo": "assets/images/logo-original.png",
+    "priceRange": "₹8,000 - ₹18,000 / month",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+91-63727-06976",
+      "contactType": "customer service",
+      "availableLanguage": ["English", "Hindi"]
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="intro-locked">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Subtle Film Grain Overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Desktop Custom Cursor Follower -->
+  <div class="cursor-follower" id="cursorFollower" aria-hidden="true">
+    <span class="cursor-dot"></span>
+    <span class="cursor-ring"></span>
+  </div>
+
+  <!-- =========================================================
+       CINEMATIC LOGO INTRO OVERLAY (Plays once per session)
+       ========================================================= -->
+  <div class="intro-overlay" id="introOverlay" role="dialog" aria-label="ATTEMPT MEDIA Brand Introduction" aria-modal="true">
+    <!-- Optional user-supplied video container (activated via js/data.js if video files are added) -->
+    <video
+      id="introVideo"
+      class="intro-video"
+      muted
+      playsinline
+      autoplay
+      preload="auto"
+      hidden
+      aria-hidden="true"
+    ></video>
+
+    <!-- Lightweight particle canvas -->
+    <canvas id="introParticles" class="intro-particles" aria-hidden="true"></canvas>
+
+    <!-- Center radial glow pulse -->
+    <div class="intro-glow" id="introGlow" aria-hidden="true"></div>
+
+    <!-- Thin center light line -->
+    <div class="intro-line-wrap" aria-hidden="true">
+      <div class="intro-line intro-line-left" id="introLineLeft"></div>
+      <div class="intro-line intro-line-right" id="introLineRight"></div>
+    </div>
+
+    <!-- Real Logo Lockup (Dual clipped layers of exact unaltered file for wordmark wipe + shine) -->
+    <div class="intro-stage" id="introStage">
+      <div class="intro-logo-box" id="introLogoBox">
+        <picture class="intro-logo-layer intro-logo-symbol" id="introLogoSymbol">
+          <source srcset="assets/images/logo.webp" type="image/webp" />
+          <img src="assets/images/logo.png" alt="ATTEMPT MEDIA logo" width="1024" height="1024" decoding="sync" />
+        </picture>
+        <picture class="intro-logo-layer intro-logo-wordmark" id="introLogoWordmark" aria-hidden="true">
+          <source srcset="assets/images/logo.webp" type="image/webp" />
+          <img src="assets/images/logo.png" alt="" width="1024" height="1024" decoding="sync" />
+        </picture>
+        <div class="intro-shine" id="introShine" aria-hidden="true"></div>
+      </div>
+      <p class="intro-tagline" id="introTagline">BUILD. PROMOTE. GROW.</p>
+    </div>
+
+    <!-- Circular white light exit wipe -->
+    <div class="intro-wipe" id="introWipe" aria-hidden="true"></div>
+
+    <button type="button" class="intro-skip" id="introSkip" aria-label="Skip brand introduction">
+      <span>SKIP INTRO</span>
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       STICKY NAVIGATION BAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner container">
+      <a href="#hero" class="nav-logo" aria-label="ATTEMPT MEDIA homepage">
+        <span class="nav-logo-crop">
+          <picture>
+            <source srcset="assets/images/logo.webp" type="image/webp" />
+            <img src="assets/images/logo.png" alt="ATTEMPT MEDIA logo" width="1024" height="1024" />
+          </picture>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#hero" class="nav-link"><span class="nav-link-inner"><span data-text="Home">Home</span></span></a>
+        <a href="#services" class="nav-link"><span class="nav-link-inner"><span data-text="Services">Services</span></span></a>
+        <a href="#plans" class="nav-link"><span class="nav-link-inner"><span data-text="Plans">Plans</span></span></a>
+        <a href="#work" class="nav-link"><span class="nav-link-inner"><span data-text="Our Work">Our Work</span></span></a>
+        <a href="#about" class="nav-link"><span class="nav-link-inner"><span data-text="About">About</span></span></a>
+        <a href="#contact" class="nav-link"><span class="nav-link-inner"><span data-text="Contact">Contact</span></span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#plans" class="btn btn-primary btn-nav magnetic-btn" data-scroll-to="#plans">
+          <span class="btn-bg" aria-hidden="true"></span>
+          <span class="btn-label">GET STARTED</span>
+          <span class="btn-arrows" aria-hidden="true">
+            <svg class="arrow-primary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="arrow-secondary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span class="hamburger-line line-1"></span>
+          <span class="hamburger-line line-2"></span>
+          <span class="hamburger-line line-3"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Full-Screen Mobile Drawer Menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <div class="mobile-menu-inner">
+      <p class="mobile-menu-eyebrow">NAVIGATION</p>
+      <ul class="mobile-menu-list">
+        <li><a href="#hero" class="mobile-menu-link" data-menu-link>Home</a></li>
+        <li><a href="#services" class="mobile-menu-link" data-menu-link>Services</a></li>
+        <li><a href="#plans" class="mobile-menu-link" data-menu-link>Plans</a></li>
+        <li><a href="#work" class="mobile-menu-link" data-menu-link>Our Work</a></li>
+        <li><a href="#about" class="mobile-menu-link" data-menu-link>About</a></li>
+        <li><a href="#contact" class="mobile-menu-link" data-menu-link>Contact</a></li>
+      </ul>
+      <div class="mobile-menu-footer">
+        <a href="#plans" class="btn btn-primary btn-full" data-menu-link>
+          <span class="btn-bg" aria-hidden="true"></span>
+          <span class="btn-label">GET STARTED</span>
+          <span class="btn-arrows" aria-hidden="true">
+            <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+        <p class="mobile-menu-tagline">BUILD. PROMOTE. GROW. — +91 63727 06976</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MAIN CONTENT
+       ========================================================= -->
+  <main id="main-content">
+
+    <!-- 5. HERO SECTION -->
+    <section class="hero section-black" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-line-accent hero-line-v"></div>
+        <div class="hero-line-accent hero-line-h"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="eyebrow hero-reveal-item">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            YOUR CREATIVE DIGITAL GROWTH PARTNER
+          </p>
+
+          <h1 class="hero-title" aria-label="BUILD. PROMOTE. GROW.">
+            <span class="split-line"><span class="split-line-inner hero-word">BUILD.</span></span>
+            <span class="split-line"><span class="split-line-inner hero-word word-muted">PROMOTE.</span></span>
+            <span class="split-line"><span class="split-line-inner hero-word">GROW.</span></span>
+          </h1>
+
+          <div class="hero-bottom">
+            <p class="hero-description hero-reveal-item">
+              We help businesses build a powerful digital presence through professional websites, creative marketing, branding and engaging promotional content.
+            </p>
+
+            <div class="hero-cta-group hero-reveal-item">
+              <a href="#plans" class="btn btn-primary magnetic-btn" data-scroll-to="#plans">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">EXPLORE PLANS</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+
+              <a href="#contact" class="btn btn-secondary magnetic-btn" data-scroll-to="#contact">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">LET'S WORK TOGETHER</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#services" class="scroll-indicator" aria-label="Scroll to services" data-scroll-to="#services">
+        <span class="scroll-indicator-text">SCROLL</span>
+        <span class="scroll-indicator-track" aria-hidden="true">
+          <span class="scroll-indicator-thumb"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- MARQUEE STRIP 1 -->
+    <div class="marquee-strip" aria-label="Brand tagline marquee">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-word solid">BUILD.</span>
+          <span class="marquee-word outline">PROMOTE.</span>
+          <span class="marquee-word solid">GROW.</span>
+          <span class="marquee-sep" aria-hidden="true">—</span>
+          <span class="marquee-word outline">BUILD.</span>
+          <span class="marquee-word solid">PROMOTE.</span>
+          <span class="marquee-word outline">GROW.</span>
+          <span class="marquee-sep" aria-hidden="true">—</span>
+        </div>
+        <div class="marquee-group" aria-hidden="true">
+          <span class="marquee-word solid">BUILD.</span>
+          <span class="marquee-word outline">PROMOTE.</span>
+          <span class="marquee-word solid">GROW.</span>
+          <span class="marquee-sep">—</span>
+          <span class="marquee-word outline">BUILD.</span>
+          <span class="marquee-word solid">PROMOTE.</span>
+          <span class="marquee-word outline">GROW.</span>
+          <span class="marquee-sep">—</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. SERVICES SECTION -->
+    <section class="section section-soft" id="services">
+      <span class="bg-watermark" aria-hidden="true">SERVICES</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-meta-row">
+            <span class="eyebrow">WHAT WE DO</span>
+            <span class="section-number" aria-hidden="true">01</span>
+          </div>
+          <h2 class="section-heading split-reveal">
+            Everything Your Business <span class="word-muted">Needs To</span> Grow Online.
+          </h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass-card reveal-card">
+            <div class="service-card-top">
+              <span class="service-index">01</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3M7 9l3 3-3 3M13 15h4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="card-title">WEBSITE DEVELOPMENT</h3>
+            <p class="card-copy">Professional, responsive and mobile-friendly websites for businesses.</p>
+          </article>
+
+          <article class="service-card glass-card reveal-card">
+            <div class="service-card-top">
+              <span class="service-index">02</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+              </span>
+            </div>
+            <h3 class="card-title">SOCIAL MEDIA MARKETING</h3>
+            <p class="card-copy">Creative promotional posts, Instagram optimization and content creation.</p>
+          </article>
+
+          <article class="service-card glass-card reveal-card">
+            <div class="service-card-top">
+              <span class="service-index">03</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3V9z" stroke-linejoin="round"/><path d="M7 4v16M17 4v16" stroke-linecap="round"/></svg>
+              </span>
+            </div>
+            <h3 class="card-title">VIDEO &amp; REEL EDITING</h3>
+            <p class="card-copy">Engaging promotional videos and reels for business growth.</p>
+          </article>
+
+          <article class="service-card glass-card reveal-card">
+            <div class="service-card-top">
+              <span class="service-index">04</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="card-title">BRANDING &amp; IDENTITY</h3>
+            <p class="card-copy">Professional brand identity, digital visiting cards and promotional designs.</p>
+          </article>
+
+          <article class="service-card glass-card reveal-card">
+            <div class="service-card-top">
+              <span class="service-index">05</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s7-6.2 7-11.5A7 7 0 1 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+              </span>
+            </div>
+            <h3 class="card-title">GOOGLE BUSINESS PROFILE</h3>
+            <p class="card-copy">Assistance with establishing your business on Google.</p>
+          </article>
+
+          <article class="service-card glass-card reveal-card">
+            <div class="service-card-top">
+              <span class="service-index">06</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </div>
+            <h3 class="card-title">DIGITAL MARKETING</h3>
+            <p class="card-copy">Digital strategies to improve brand visibility and customer reach.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 & 7B. MONTHLY PLANS SECTION -->
+    <section class="section section-black" id="plans">
+      <span class="bg-watermark" aria-hidden="true">PLANS</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-meta-row">
+            <span class="eyebrow">MONTHLY PLANS</span>
+            <span class="section-number" aria-hidden="true">02</span>
+          </div>
+          <h2 class="section-heading split-reveal">
+            INVEST IN YOUR <span class="word-muted">DIGITAL</span> GROWTH.
+          </h2>
+          <p class="section-subheading reveal-up">
+            Affordable digital solutions designed for businesses of every size.
+          </p>
+        </div>
+
+        <!-- Monthly Plans Grid (Rendered cleanly in HTML and synced with js/data.js) -->
+        <div class="plans-grid" id="plansGrid">
+          <!-- 01 IGNITE -->
+          <article class="plan-card glass-card reveal-card" data-plan-card="ignite">
+            <div class="plan-header">
+              <div class="plan-meta">
+                <span class="plan-tier-label">01 · ENTRY PLAN</span>
+              </div>
+              <h3 class="plan-name">IGNITE</h3>
+              <div class="plan-price-row">
+                <span class="plan-price">₹8,000</span>
+                <span class="plan-period">/ month</span>
+              </div>
+              <p class="plan-tagline">Build your brand presence.</p>
+            </div>
+
+            <div class="plan-divider" aria-hidden="true"></div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>10 Professional Reels</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>5 Static Posts / Creatives</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Professional Video Editing</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Content Planning</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Caption Writing</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Hashtag &amp; SEO Research</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Instagram Profile Optimization</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>No Model Included</span></li>
+            </ul>
+
+            <div class="plan-actions">
+              <button type="button" class="btn btn-primary btn-book-now magnetic-btn" data-book-now data-plan="ignite">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+                </span>
+                <span class="btn-label">BOOK NOW</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="btn-loading-bar" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="btn btn-secondary btn-get-plan magnetic-btn" data-select-plan="ignite">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">GET IGNITE</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+            </div>
+            <div class="book-fallback-slot" data-fallback-for="ignite" aria-live="polite"></div>
+          </article>
+
+          <!-- 02 ELEVATE -->
+          <article class="plan-card glass-card reveal-card" data-plan-card="elevate">
+            <div class="plan-header">
+              <div class="plan-meta">
+                <span class="plan-tier-label">02 · MID-TIER PLAN</span>
+              </div>
+              <h3 class="plan-name">ELEVATE</h3>
+              <div class="plan-price-row">
+                <span class="plan-price">₹11,000</span>
+                <span class="plan-period">/ month</span>
+              </div>
+              <p class="plan-tagline">Take your content to the next level.</p>
+            </div>
+
+            <div class="plan-divider" aria-hidden="true"></div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>12 Professional Reels</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>5 Static Posts / Creatives</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Professional Video Editing</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Advanced Content Strategy</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Content Calendar</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Caption Writing &amp; SEO</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>8 Story Designs</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meta Ads Management</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Ad Creative &amp; Video Suggestions</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Ad Campaign Strategy</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Monthly Performance Report</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>No Model Included</span></li>
+            </ul>
+
+            <div class="plan-actions">
+              <button type="button" class="btn btn-primary btn-book-now magnetic-btn" data-book-now data-plan="elevate">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+                </span>
+                <span class="btn-label">BOOK NOW</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="btn-loading-bar" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="btn btn-secondary btn-get-plan magnetic-btn" data-select-plan="elevate">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">GET ELEVATE</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+            </div>
+            <div class="book-fallback-slot" data-fallback-for="elevate" aria-live="polite"></div>
+          </article>
+
+          <!-- 03 DOMINATE (TOP TIER) -->
+          <article class="plan-card plan-card-featured glass-card reveal-card" data-plan-card="dominate">
+            <div class="plan-header">
+              <div class="plan-meta">
+                <span class="plan-tier-label">03 · FULL-SERVICE PLAN</span>
+                <span class="plan-badge-top">TOP TIER</span>
+              </div>
+              <h3 class="plan-name">DOMINATE</h3>
+              <div class="plan-price-row">
+                <span class="plan-price">₹18,000</span>
+                <span class="plan-period">/ month</span>
+              </div>
+              <p class="plan-tagline">Complete brand content &amp; marketing support.</p>
+            </div>
+
+            <div class="plan-divider" aria-hidden="true"></div>
+
+            <ul class="plan-features">
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>20–25 Professional Reels</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>5–10 Static Posts / Creatives</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Professional Model Included</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Professional Model Shoots</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Premium Video Editing</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Advanced Content Strategy</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Monthly Content Calendar</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Caption Writing &amp; SEO</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Story Designs</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Meta Ads Management</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Ad Creative &amp; Video Selection</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Campaign Planning &amp; Optimization</span></li>
+              <li><span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12l5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Monthly Performance Report</span></li>
+            </ul>
+
+            <div class="plan-actions">
+              <button type="button" class="btn btn-primary btn-book-now magnetic-btn" data-book-now data-plan="dominate">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+                </span>
+                <span class="btn-label">BOOK NOW</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="btn-loading-bar" aria-hidden="true"></span>
+              </button>
+
+              <button type="button" class="btn btn-secondary btn-get-plan magnetic-btn" data-select-plan="dominate">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">GET DOMINATE</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+            </div>
+            <div class="book-fallback-slot" data-fallback-for="dominate" aria-live="polite"></div>
+          </article>
+        </div>
+
+        <div class="plans-notes reveal-up">
+          <p class="plans-note-highlight">
+            Tap <strong>BOOK NOW</strong> to message us directly on WhatsApp and book your plan. Payment will be coordinated through WhatsApp.
+          </p>
+          <p class="plans-note-sub">
+            Advertising budget is separate and payable by the client.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. CUSTOM PLAN STRIP -->
+    <section class="custom-strip section-soft" id="custom-plan" aria-labelledby="customPlanHeading">
+      <div class="container custom-strip-inner reveal-up">
+        <div class="custom-strip-text">
+          <span class="eyebrow">TAILORED SOLUTIONS</span>
+          <h2 class="custom-strip-heading" id="customPlanHeading">NEED SOMETHING CUSTOM?</h2>
+          <p class="custom-strip-copy">Tell us what your business needs and we will shape a plan around it.</p>
+        </div>
+        <div class="custom-strip-action">
+          <button type="button" class="btn btn-primary magnetic-btn" id="talkToUsBtn">
+            <span class="btn-bg" aria-hidden="true"></span>
+            <span class="btn-wa-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+            </span>
+            <span class="btn-label">TALK TO US</span>
+            <span class="btn-arrows" aria-hidden="true">
+              <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </button>
+          <div class="book-fallback-slot" id="talkToUsFallback" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. WHY ATTEMPT MEDIA? -->
+    <section class="section section-black" id="why-us">
+      <span class="bg-watermark" aria-hidden="true">ADVANTAGE</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-meta-row">
+            <span class="eyebrow">WHY ATTEMPT MEDIA?</span>
+            <span class="section-number" aria-hidden="true">03</span>
+          </div>
+          <h2 class="section-heading split-reveal">
+            WHY BUILD YOUR <span class="word-muted">BRAND</span> WITH US?
+          </h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card glass-card reveal-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 2v4M16 2v4M3 10h18M9 15l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="why-title">Clear Monthly Plans</h3>
+            <p class="why-copy">Transparent pricing and structured deliverables every month with zero ambiguity.</p>
+          </article>
+
+          <article class="why-card glass-card reveal-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="why-title">Creative &amp; Modern Designs</h3>
+            <p class="why-copy">Editorial visuals, motion edits, and brand systems crafted to stand out cleanly.</p>
+          </article>
+
+          <article class="why-card glass-card reveal-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2" stroke-linecap="round"/></svg>
+            </span>
+            <h3 class="why-title">Mobile-Friendly Websites</h3>
+            <p class="why-copy">Responsive digital experiences engineered for fast loading on every screen size.</p>
+          </article>
+
+          <article class="why-card glass-card reveal-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18" stroke-linecap="round"/></svg>
+            </span>
+            <h3 class="why-title">Complete Digital Solutions</h3>
+            <p class="why-copy">Websites, social media, reels, branding, and Google visibility under one roof.</p>
+          </article>
+
+          <article class="why-card glass-card reveal-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M5 16v-4M10 16V8M15 16v-6M20 16V4" stroke-linecap="round"/></svg>
+            </span>
+            <h3 class="why-title">Business-Focused Approach</h3>
+            <p class="why-copy">Strategy tailored to real commercial goals—visibility, trust, and consistent reach.</p>
+          </article>
+
+          <article class="why-card glass-card reveal-card">
+            <span class="why-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3 class="why-title">Direct WhatsApp Support</h3>
+            <p class="why-copy">Fast, direct communication on WhatsApp for smooth onboarding and monthly updates.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. PORTFOLIO / OUR WORK -->
+    <section class="section section-soft" id="work">
+      <span class="bg-watermark" aria-hidden="true">WORK</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-meta-row">
+            <span class="eyebrow">OUR WORK</span>
+            <span class="section-number" aria-hidden="true">04</span>
+          </div>
+          <h2 class="section-heading split-reveal">
+            CREATIVITY THAT <span class="word-muted">MAKES AN</span> IMPACT.
+          </h2>
+        </div>
+
+        <div class="work-filters" role="tablist" aria-label="Filter portfolio by category">
+          <button type="button" class="work-filter-btn is-active" data-work-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="work-filter-btn" data-work-filter="Website Designs" role="tab" aria-selected="false">Website Designs</button>
+          <button type="button" class="work-filter-btn" data-work-filter="Social Media Creatives" role="tab" aria-selected="false">Social Media Creatives</button>
+          <button type="button" class="work-filter-btn" data-work-filter="Promotional Reels" role="tab" aria-selected="false">Promotional Reels</button>
+          <button type="button" class="work-filter-btn" data-work-filter="Branding & Graphics" role="tab" aria-selected="false">Branding &amp; Graphics</button>
+        </div>
+
+        <div class="work-grid" id="workGrid">
+          <!-- Populated cleanly from js/data.js for effortless replacement -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. ABOUT SECTION -->
+    <section class="section section-black" id="about">
+      <span class="bg-watermark" aria-hidden="true">ABOUT</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-meta-row">
+            <span class="eyebrow">ABOUT ATTEMPT MEDIA</span>
+            <span class="section-number" aria-hidden="true">05</span>
+          </div>
+          <h2 class="section-heading split-reveal">
+            WE HELP BUSINESSES <span class="word-muted">GET</span> NOTICED.
+          </h2>
+        </div>
+
+        <div class="about-editorial">
+          <div class="about-lead reveal-up">
+            <p class="about-statement">
+              ATTEMPT MEDIA is a creative digital media and marketing brand focused on helping businesses establish their online presence.
+            </p>
+          </div>
+
+          <div class="about-details reveal-up">
+            <p class="about-copy">
+              From building professional websites to creating promotional content and developing brand identities, we bring essential digital services together under one roof.
+            </p>
+            <div class="about-mission-box glass-card">
+              <span class="about-mission-label">OUR MISSION IS SIMPLE</span>
+              <p class="about-mission-title">BUILD. PROMOTE. GROW.</p>
+              <p class="about-mission-sub">Your Business Deserves To Be Seen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. HOW IT WORKS -->
+    <section class="section section-soft" id="how-it-works">
+      <span class="bg-watermark" aria-hidden="true">PROCESS</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-meta-row">
+            <span class="eyebrow">HOW IT WORKS</span>
+            <span class="section-number" aria-hidden="true">06</span>
+          </div>
+          <h2 class="section-heading split-reveal">
+            FROM IDEA TO <span class="word-muted">CONSISTENT</span> GROWTH.
+          </h2>
+        </div>
+
+        <div class="timeline" id="processTimeline">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-step reveal-card">
+            <div class="timeline-node" aria-hidden="true"><span>01</span></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-num">STEP 01</span>
+              <h3 class="timeline-title">CHOOSE YOUR PLAN</h3>
+              <p class="timeline-copy">Select the monthly plan that suits your business.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step reveal-card">
+            <div class="timeline-node" aria-hidden="true"><span>02</span></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-num">STEP 02</span>
+              <h3 class="timeline-title">SHARE YOUR DETAILS</h3>
+              <p class="timeline-copy">Provide your business information, photos and requirements.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step reveal-card">
+            <div class="timeline-node" aria-hidden="true"><span>03</span></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-num">STEP 03</span>
+              <h3 class="timeline-title">WE CREATE</h3>
+              <p class="timeline-copy">Our team works on your content, branding and marketing every month.</p>
+            </div>
+          </article>
+
+          <article class="timeline-step reveal-card">
+            <div class="timeline-node" aria-hidden="true"><span>04</span></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-num">STEP 04</span>
+              <h3 class="timeline-title">LAUNCH &amp; GROW</h3>
+              <p class="timeline-copy">Your content goes live and your business is ready to reach more people.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE STRIP 2 -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-word outline">YOUR BUSINESS DESERVES TO BE SEEN.</span>
+          <span class="marquee-sep">—</span>
+          <span class="marquee-word solid">BUILD. PROMOTE. GROW.</span>
+          <span class="marquee-sep">—</span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-word outline">YOUR BUSINESS DESERVES TO BE SEEN.</span>
+          <span class="marquee-sep">—</span>
+          <span class="marquee-word solid">BUILD. PROMOTE. GROW.</span>
+          <span class="marquee-sep">—</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 13. CONTACT AND WHATSAPP -->
+    <section class="section section-black" id="contact">
+      <span class="bg-watermark" aria-hidden="true">CONTACT</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-meta-row">
+            <span class="eyebrow">GET IN TOUCH</span>
+            <span class="section-number" aria-hidden="true">07</span>
+          </div>
+          <h2 class="section-heading split-reveal">
+            LET'S MAKE YOUR <span class="word-muted">BUSINESS</span> STAND OUT.
+          </h2>
+          <p class="section-subheading reveal-up">
+            Have a business? Need content or want to promote your brand? Let's talk.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-info reveal-up">
+            <div class="contact-card glass-card">
+              <span class="contact-card-label">OFFICIAL WHATSAPP</span>
+              <p class="contact-number">+91 63727 06976</p>
+              <p class="contact-card-desc">
+                Message us directly on WhatsApp for plan enquiries, custom scopes, help, or feedback.
+              </p>
+
+              <button type="button" class="btn btn-primary btn-full magnetic-btn" id="contactWhatsappBtn">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+                </span>
+                <span class="btn-label">CONTACT US</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <div class="book-fallback-slot" id="contactBtnFallback" aria-live="polite"></div>
+
+              <div class="contact-note">
+                <p>This is an enquiry system only. Payment is coordinated separately via WhatsApp once your scope is confirmed.</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="enquiry-form glass-card reveal-up" id="enquiryForm" novalidate>
+            <div class="form-grid">
+              <div class="field-group">
+                <input type="text" id="eqName" name="fullName" class="field-input" placeholder=" " required autocomplete="name" />
+                <label for="eqName" class="field-label">Full Name *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="eqNameError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="text" id="eqBusiness" name="businessName" class="field-input" placeholder=" " required autocomplete="organization" />
+                <label for="eqBusiness" class="field-label">Business Name *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="eqBusinessError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="tel" id="eqPhone" name="phone" class="field-input" placeholder=" " required inputmode="tel" autocomplete="tel" />
+                <label for="eqPhone" class="field-label">Phone Number *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="eqPhoneError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="email" id="eqEmail" name="email" class="field-input" placeholder=" " required inputmode="email" autocomplete="email" />
+                <label for="eqEmail" class="field-label">Email Address *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="eqEmailError" role="alert"></span>
+              </div>
+
+              <div class="field-group field-full">
+                <select id="eqPlan" name="plan" class="field-input field-select" required>
+                  <option value="" disabled selected>Choose a plan</option>
+                  <option value="Ignite — ₹8,000/month">Ignite — ₹8,000/month</option>
+                  <option value="Elevate — ₹11,000/month">Elevate — ₹11,000/month</option>
+                  <option value="Dominate — ₹18,000/month">Dominate — ₹18,000/month</option>
+                  <option value="Custom Enquiry">Custom Enquiry</option>
+                </select>
+                <label for="eqPlan" class="field-label field-label-static">Select Plan *</label>
+                <span class="field-select-chevron" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="eqPlanError" role="alert"></span>
+              </div>
+
+              <div class="field-group field-full">
+                <textarea id="eqMessage" name="message" class="field-input field-textarea" rows="4" placeholder=" " required></textarea>
+                <label for="eqMessage" class="field-label">Message *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="eqMessageError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn-primary btn-full magnetic-btn" id="eqSubmitBtn">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">SEND ENQUIRY ON WHATSAPP</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+              <div class="book-fallback-slot" id="eqFormFallback" aria-live="polite"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 14. TERMS & CONDITIONS (ACCORDION) -->
+    <section class="section section-soft" id="terms">
+      <div class="container">
+        <div class="terms-wrap">
+          <div class="section-header terms-header">
+            <div class="section-meta-row">
+              <span class="eyebrow">TRANSPARENT POLICIES</span>
+              <span class="section-number" aria-hidden="true">08</span>
+            </div>
+            <h2 class="section-heading split-reveal">
+              TERMS &amp; <span class="word-muted">CONDITIONS.</span>
+            </h2>
+          </div>
+
+          <div class="accordion" id="termsAccordion">
+            <div class="accordion-item">
+              <button
+                type="button"
+                class="accordion-trigger"
+                aria-expanded="false"
+                aria-controls="termsPanel"
+                id="termsTrigger"
+              >
+                <span class="accordion-title">Read Project Terms &amp; Payment Policies</span>
+                <span class="accordion-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14" stroke-linecap="round"/></svg>
+                </span>
+              </button>
+              <div class="accordion-panel" id="termsPanel" role="region" aria-labelledby="termsTrigger" hidden>
+                <div class="accordion-panel-inner">
+                  <ul class="terms-list">
+                    <li>50% advance payment.</li>
+                    <li>Remaining 50% after project completion.</li>
+                    <li>Client must provide business details, photos and necessary content.</li>
+                    <li>Domain and hosting charges are separate.</li>
+                    <li>Paid advertising budget is not included.</li>
+                    <li>Packages are one-time services unless monthly management is agreed upon.</li>
+                    <li>Additional requirements may incur extra charges.</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       15. FOOTER
+       ========================================================= -->
+  <footer class="footer section-black" id="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo-link" aria-label="ATTEMPT MEDIA back to top">
+            <picture>
+              <source srcset="assets/images/logo.webp" type="image/webp" />
+              <img src="assets/images/logo.png" alt="ATTEMPT MEDIA logo" class="footer-logo-img" width="1024" height="1024" loading="lazy" />
+            </picture>
+          </a>
+          <p class="footer-brand-name">ATTEMPT MEDIA</p>
+          <p class="footer-tagline">BUILD. PROMOTE. GROW.</p>
+          <p class="footer-subtagline">Your Business Deserves To Be Seen.</p>
+          <p class="footer-pillars">Websites | Social Media Marketing | Branding | Digital Growth</p>
+          <p class="footer-summary">Everything your business needs to grow online, under one roof.</p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h3 class="footer-col-title">QUICK NAVIGATION</h3>
+            <ul class="footer-links">
+              <li><a href="#hero" class="text-link">Home</a></li>
+              <li><a href="#services" class="text-link">Services</a></li>
+              <li><a href="#plans" class="text-link">Monthly Plans</a></li>
+              <li><a href="#work" class="text-link">Our Work</a></li>
+              <li><a href="#about" class="text-link">About</a></li>
+              <li><a href="#contact" class="text-link">Contact</a></li>
+              <li><a href="#terms" class="text-link">Terms &amp; Conditions</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title">SERVICES</h3>
+            <ul class="footer-links">
+              <li><a href="#services" class="text-link">Website Development</a></li>
+              <li><a href="#services" class="text-link">Social Media Marketing</a></li>
+              <li><a href="#services" class="text-link">Video &amp; Reel Editing</a></li>
+              <li><a href="#services" class="text-link">Branding &amp; Identity</a></li>
+              <li><a href="#services" class="text-link">Google Business Profile</a></li>
+              <li><a href="#services" class="text-link">Digital Marketing</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-col-title">CONTACT &amp; HELP</h3>
+            <p class="footer-contact-item">WhatsApp Support</p>
+            <p class="footer-contact-phone">+91 63727 06976</p>
+
+            <div class="footer-help-box">
+              <h4 class="footer-help-title">Help &amp; Feedback</h4>
+              <p class="footer-help-copy">Need assistance or want to share feedback with our team?</p>
+              <a
+                href="https://wa.me/916372706976?text=Hello%20ATTEMPT%20MEDIA%2C%20I%20need%20help%20or%20would%20like%20to%20share%20feedback."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm footer-wa-link"
+                data-wa-default
+              >
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">WHATSAPP HELP (+91 63727 06976)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; <span id="currentYear">2026</span> ATTEMPT MEDIA. All rights reserved.</p>
+        <p class="footer-bottom-tag">BUILD. PROMOTE. GROW.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING SOCIAL & WHATSAPP DOCK (Black & white only)
+       ========================================================= -->
+  <div class="floating-dock" aria-label="Quick contact actions">
+    <a
+      href="https://www.instagram.com/attempt.media/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="floating-action floating-ig"
+      id="floatingIgBtn"
+      aria-label="Follow @attempt.media on Instagram"
+    >
+      <span class="floating-action-label">@ATTEMPT.MEDIA</span>
+      <span class="floating-action-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.5" y="2.5" width="19" height="19" rx="5.5" />
+          <circle cx="12" cy="12" r="4.2" />
+          <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+        </svg>
+      </span>
+    </a>
+
+    <a
+      href="https://wa.me/916372706976?text=Hello%20ATTEMPT%20MEDIA%2C%20I%20need%20help%20or%20would%20like%20to%20share%20feedback."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="floating-action floating-wa"
+      id="floatingWaBtn"
+      aria-label="Chat with ATTEMPT MEDIA on WhatsApp"
+      data-wa-default
+    >
+      <span class="floating-wa-pulse" aria-hidden="true"></span>
+      <span class="floating-action-label">CHAT ON WHATSAPP</span>
+      <span class="floating-action-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+      </span>
+    </a>
+  </div>
+
+  <!-- =========================================================
+       16. MULTI-STEP CHECKOUT MODAL (SELECT PLAN -> DETAILS -> REVIEW -> WHATSAPP)
+       ========================================================= -->
+  <div class="checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutModalTitle" hidden>
+    <div class="checkout-backdrop" id="checkoutBackdrop"></div>
+
+    <div class="checkout-dialog" id="checkoutDialog">
+      <div class="checkout-topbar">
+        <div class="checkout-brand-mark">
+          <span class="checkout-logo-crop">
+            <picture>
+              <source srcset="assets/images/logo.webp" type="image/webp" />
+              <img src="assets/images/logo.png" alt="ATTEMPT MEDIA logo" width="1024" height="1024" />
+            </picture>
+          </span>
+          <span class="checkout-topbar-title" id="checkoutModalTitle">ORDER CHECKOUT</span>
+        </div>
+
+        <button type="button" class="checkout-close" id="checkoutCloseBtn" aria-label="Close checkout">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+
+      <!-- Progress Bar & Stepper -->
+      <div class="checkout-progress-wrap">
+        <div class="checkout-steps-labels" aria-label="Checkout progress">
+          <span class="step-pill is-active" data-step-indicator="1">01 PLAN</span>
+          <span class="step-pill" data-step-indicator="2">02 DETAILS</span>
+          <span class="step-pill" data-step-indicator="3">03 REVIEW</span>
+          <span class="step-pill" data-step-indicator="4">04 WHATSAPP</span>
+        </div>
+        <div class="checkout-progress-track" aria-hidden="true">
+          <div class="checkout-progress-bar" id="checkoutProgressBar"></div>
+        </div>
+      </div>
+
+      <div class="checkout-body" id="checkoutBody">
+        <!-- STEP 1: SELECT PLAN -->
+        <section class="checkout-step is-active" data-step="1" aria-label="Step 1: Select Plan">
+          <div class="checkout-step-head">
+            <span class="eyebrow">STEP 01 · SELECT PLAN</span>
+            <h2 class="checkout-heading">CONFIRM YOUR MONTHLY PLAN.</h2>
+            <p class="checkout-sub">Review your selected plan or switch tiers before entering your business details.</p>
+          </div>
+
+          <div class="checkout-plan-switcher" role="group" aria-label="Switch monthly plan">
+            <button type="button" class="plan-switch-btn" data-checkout-switch="ignite">IGNITE · ₹8,000</button>
+            <button type="button" class="plan-switch-btn" data-checkout-switch="elevate">ELEVATE · ₹11,000</button>
+            <button type="button" class="plan-switch-btn" data-checkout-switch="dominate">DOMINATE · ₹18,000</button>
+          </div>
+
+          <div class="checkout-plan-summary glass-card" id="checkoutPlanSummary">
+            <div class="cps-top">
+              <div>
+                <span class="cps-tier" id="cpsTier">01 · ENTRY PLAN</span>
+                <h3 class="cps-name" id="cpsName">IGNITE</h3>
+                <p class="cps-tagline" id="cpsTagline">Build your brand presence.</p>
+              </div>
+              <div class="cps-price-box">
+                <span class="cps-price" id="cpsPrice">₹8,000</span>
+                <span class="cps-period">/ month</span>
+              </div>
+            </div>
+            <div class="plan-divider" aria-hidden="true"></div>
+            <p class="cps-includes-label">INCLUDED SERVICES</p>
+            <ul class="cps-features" id="cpsFeatures"></ul>
+            <div class="cps-amount-bar">
+              <span>Monthly Amount</span>
+              <strong id="cpsAmount">₹8,000 / month</strong>
+            </div>
+          </div>
+
+          <div class="checkout-footer-actions">
+            <button type="button" class="btn btn-secondary" id="checkoutBackToSite">
+              <span class="btn-bg" aria-hidden="true"></span>
+              <span class="btn-label">CHANGE / BACK</span>
+            </button>
+            <button type="button" class="btn btn-primary" id="step1ContinueBtn">
+              <span class="btn-bg" aria-hidden="true"></span>
+              <span class="btn-label">CONTINUE</span>
+              <span class="btn-arrows" aria-hidden="true">
+                <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <!-- STEP 2: ENTER DETAILS -->
+        <section class="checkout-step" data-step="2" aria-label="Step 2: Enter Details" hidden>
+          <div class="checkout-step-head">
+            <span class="eyebrow">STEP 02 · YOUR DETAILS</span>
+            <h2 class="checkout-heading">LET'S GET YOUR PROJECT STARTED.</h2>
+            <p class="checkout-sub">Provide your contact and business details so our team can prepare your onboarding on WhatsApp.</p>
+          </div>
+
+          <form id="checkoutDetailsForm" class="checkout-form" novalidate>
+            <div class="form-grid">
+              <div class="field-group">
+                <input type="text" id="coFullName" name="fullName" class="field-input" placeholder=" " required autocomplete="name" />
+                <label for="coFullName" class="field-label">Full Name *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coFullNameError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="email" id="coEmail" name="email" class="field-input" placeholder=" " required inputmode="email" autocomplete="email" />
+                <label for="coEmail" class="field-label">Gmail / Email *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coEmailError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="tel" id="coPhone" name="mobile" class="field-input" placeholder=" " required inputmode="tel" autocomplete="tel" />
+                <label for="coPhone" class="field-label">Mobile Number *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coPhoneError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="text" id="coBusinessName" name="businessName" class="field-input" placeholder=" " required autocomplete="organization" />
+                <label for="coBusinessName" class="field-label">Business Name *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coBusinessNameError" role="alert"></span>
+              </div>
+
+              <div class="field-group field-full">
+                <input type="text" id="coAddress" name="address" class="field-input" placeholder=" " required autocomplete="street-address" />
+                <label for="coAddress" class="field-label">Complete Business Address *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coAddressError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="text" id="coCity" name="city" class="field-input" placeholder=" " required autocomplete="address-level2" />
+                <label for="coCity" class="field-label">City *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coCityError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="text" id="coState" name="state" class="field-input" placeholder=" " required autocomplete="address-level1" />
+                <label for="coState" class="field-label">State *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coStateError" role="alert"></span>
+              </div>
+
+              <div class="field-group">
+                <input type="text" id="coPin" name="pin" class="field-input" placeholder=" " required inputmode="numeric" autocomplete="postal-code" maxlength="10" />
+                <label for="coPin" class="field-label">PIN Code *</label>
+                <span class="field-underline" aria-hidden="true"></span>
+                <span class="field-error" id="coPinError" role="alert"></span>
+              </div>
+
+              <div class="field-group field-full">
+                <textarea id="coRequirements" name="requirements" class="field-input field-textarea" rows="3" placeholder=" "></textarea>
+                <label for="coRequirements" class="field-label">Additional Requirements (optional)</label>
+                <span class="field-underline" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="checkout-footer-actions">
+              <button type="button" class="btn btn-secondary" id="step2BackBtn">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">BACK TO PLAN</span>
+              </button>
+              <button type="submit" class="btn btn-primary" id="step2ReviewBtn">
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">REVIEW ORDER</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </button>
+            </div>
+          </form>
+        </section>
+
+        <!-- STEP 3: REVIEW ORDER -->
+        <section class="checkout-step" data-step="3" aria-label="Step 3: Review Order" hidden>
+          <div class="checkout-step-head">
+            <span class="eyebrow">STEP 03 · ORDER SUMMARY</span>
+            <h2 class="checkout-heading">REVIEW YOUR ORDER.</h2>
+            <p class="checkout-sub">Verify your customer and plan details before continuing to WhatsApp.</p>
+          </div>
+
+          <div class="review-grid">
+            <div class="review-card glass-card">
+              <h3 class="review-card-title">CUSTOMER DETAILS</h3>
+              <dl class="review-dl" id="reviewCustomerDetails"></dl>
+            </div>
+
+            <div class="review-card glass-card">
+              <h3 class="review-card-title">ORDER DETAILS</h3>
+              <div class="review-plan-head">
+                <span class="review-plan-name" id="reviewPlanName">IGNITE</span>
+                <span class="review-plan-price" id="reviewPlanPrice">₹8,000 / month</span>
+              </div>
+              <p class="review-sub-label">INCLUDED SERVICES</p>
+              <ul class="review-features" id="reviewPlanFeatures"></ul>
+              <div class="review-req-block">
+                <span class="review-sub-label">ADDITIONAL REQUIREMENTS</span>
+                <p class="review-req-text" id="reviewRequirements">None specified.</p>
+              </div>
+              <div class="cps-amount-bar">
+                <span>Monthly Amount</span>
+                <strong id="reviewMonthlyAmount">₹8,000 / month</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="payment-notes-box">
+            <p>Payment will be coordinated through WhatsApp. Our team will share the payment instructions with you.</p>
+            <p>50% advance payment is required to begin the project. The remaining 50% is payable after project completion.</p>
+          </div>
+
+          <div class="checkout-footer-actions">
+            <button type="button" class="btn btn-secondary" id="step3BackBtn">
+              <span class="btn-bg" aria-hidden="true"></span>
+              <span class="btn-label">GO BACK AND EDIT</span>
+            </button>
+            <button type="button" class="btn btn-primary" id="step3ConfirmBtn">
+              <span class="btn-bg" aria-hidden="true"></span>
+              <span class="btn-wa-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+              </span>
+              <span class="btn-label">CONFIRM &amp; CONTINUE TO WHATSAPP</span>
+              <span class="btn-arrows" aria-hidden="true">
+                <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+          </div>
+        </section>
+
+        <!-- STEP 4: WHATSAPP REDIRECT & PAYMENT INSTRUCTIONS -->
+        <section class="checkout-step" data-step="4" aria-label="Step 4: WhatsApp & Payment Instructions" hidden>
+          <div class="checkout-success-screen">
+            <div class="success-check-wrap" aria-hidden="true">
+              <svg class="success-check-svg" viewBox="0 0 80 80" fill="none">
+                <circle class="success-circle" cx="40" cy="40" r="36" stroke="#FFFFFF" stroke-width="2" />
+                <path class="success-tick" d="M24 41l11 11 21-22" stroke="#F4F2ED" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </div>
+
+            <span class="eyebrow">WHATSAPP HANDOFF</span>
+            <h2 class="checkout-heading">YOUR ORDER IS READY!</h2>
+            <p class="checkout-sub" id="redirectStatusText">Redirecting you to ATTEMPT MEDIA on WhatsApp...</p>
+
+            <div class="payment-notes-box payment-notes-centered">
+              <p>Payment will be coordinated through WhatsApp. Our team will share the payment instructions with you.</p>
+              <p>50% advance payment is required to begin the project. The remaining 50% is payable after project completion.</p>
+            </div>
+
+            <div class="success-actions">
+              <a
+                href="https://wa.me/916372706976"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="manualOpenWhatsappBtn"
+              >
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-label">OPEN WHATSAPP</span>
+                <span class="btn-arrows" aria-hidden="true">
+                  <svg class="arrow-primary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  <svg class="arrow-secondary" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </span>
+              </a>
+
+              <a
+                href="https://wa.me/916372706976"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary"
+                id="fallbackBookWhatsappBtn"
+              >
+                <span class="btn-bg" aria-hidden="true"></span>
+                <span class="btn-wa-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.46 15.08L2 22l5.06-1.52A9.9 9.9 0 1 0 12.04 2Zm5.78 14.02c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3s.75-2.12 1.02-2.41c.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.03 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.35.08.13.08.73-.16 1.41Z"/></svg>
+                </span>
+                <span class="btn-label">BOOK ON WHATSAPP</span>
+              </a>
+            </div>
+
+            <button type="button" class="btn-text-back" id="step4EditBtn">Edit details or return to site</button>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/vendor/gsap.min.js" defer></script>
+  <script src="js/vendor/ScrollTrigger.min.js" defer></script>
+  <script src="js/vendor/lenis.min.js" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="js/intro.js" defer></script>
+  <script src="js/checkout.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
