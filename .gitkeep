@@ -1,0 +1,3 @@
+# Optional intro video assets:
+# Place intro.mp4, intro.webm, intro-mobile.mp4, and intro-poster.jpg here,
+# then set INTRO_VIDEO_CONFIG.enabled = true in /js/data.js.
